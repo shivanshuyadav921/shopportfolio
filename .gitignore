@@ -1,0 +1,10 @@
+node_modules
+.next
+.screenshots
+
+.next-dev.log
+.next-dev.err.log
+.next-dev-port.txt
+
+.env
+.env.local
